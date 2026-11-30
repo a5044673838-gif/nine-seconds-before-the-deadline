@@ -18,12 +18,13 @@ https://x.com/ibx1112599/status/2127368299554226226
 
 The video file is `final.mp4` (1920x1080, 60 fps). It was rendered with
 ffmpeg from generated visuals only — no downloaded footage. The render
-recipe is `make-video.sh` in this repo.
+recipe `make-video.sh` was run locally during the build, and the
+rendered `final.mp4` is posted natively on X at the post URL above.
 
 ## The video
 
 `final.mp4`, 12 seconds, 1920x1080, 60 fps, rendered with ffmpeg from
-generated visuals only (see `make-video.sh`):
+generated visuals only (render recipe `make-video.sh`, run locally during the build):
 
 - 0.0–9.0 s: a giant JetBrains Mono countdown ticks 10 down to 1, one
   number a second, over a dark ink background. Below it, the stakes
